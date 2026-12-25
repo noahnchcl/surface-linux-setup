@@ -1,0 +1,7 @@
+.surface-panel-button { -natural-hpadding: 6px; -minimum-hpadding: 3px; }
+.surface-panel-line { width: 1px; height: 1.1em; background-color: rgba(127, 127, 127, 0.7); }
+.surface-panel-item { spacing: 3px; }
+.surface-panel-icon { icon-size: 1.09em; padding: 0; margin: 0; }
+.surface-panel-value { font-feature-settings: "tnum"; }
+.surface-panel-warm { color: #f8c14a; }
+.surface-panel-hot { color: #ff7b63; }

@@ -1,0 +1,8 @@
+{
+  "uuid": "surface-panel@noahnchcl",
+  "name": "Surface Panel",
+  "description": "Temperature, CPU, memory, fan, battery and power profile in the panel. Every value can be shown or hidden on its own.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.surface-panel",
+  "version-name": "0.1.0-beta2"
+}
